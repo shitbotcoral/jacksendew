@@ -58,6 +58,7 @@ button{cursor:pointer;background:none;border:0}
 .w{width:var(--w);margin-inline:auto}
 .dp{font-family:var(--dp);font-stretch:118%;font-weight:800;text-transform:uppercase;line-height:1;letter-spacing:-.01em}
 .o{color:var(--or)}
+.nw{white-space:nowrap}
 .kick{display:inline-flex;align-items:center;gap:8px;color:var(--or);font-weight:700;font-size:.9rem;margin-bottom:12px}
 .kick::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--or);transform:rotate(45deg)}
 .sec{padding:clamp(72px,10vw,128px) 0;position:relative}
@@ -212,12 +213,12 @@ body.lock{overflow:hidden}
         <a href="#planos" class="btn b-or mg">Ver Planos e Valores <svg class="ar"><use href="#ar"/></svg></a>
         <button type="button" class="btn b-gh mg" data-reg>Regulamento de Atendimento</button>
       </div>
-      <div class="hero-m fi fi3"><span><b>CREF:</b> 007670-G/PE</span><span>Presencial &amp; App Online</span><span>Caruaru-PE</span></div>
+      <div class="hero-m fi fi3"><span class="nw"><b>CREF:</b> 007670-G/PE</span><span>Presencial &amp; App Online</span><span>Caruaru-PE</span></div>
     </div>
     <div class="hero-pw">
       <div class="hero-p"><img id="heroImg" src="img/hero.webp" onerror="nx(this)" alt="Jacks Endew Personal Trainer" width="1400" height="1875" fetchpriority="high"></div>
       <div class="chip c1"><div style="display:flex;align-items:center;gap:10px"><img src="img/icon.svg" alt="" width="26" height="26"><span>Jacks Endew<small>Personal Trainer</small></span></div></div>
-      <div class="chip c2"><div><b>CREF</b> 007670-G/PE</div></div>
+      <div class="chip c2"><div class="nw"><b>CREF</b> 007670-G/PE</div></div>
     </div>
   </div>
   <a href="#atuacao" class="scroll" aria-label="Rolar"><i></i></a>
@@ -319,7 +320,7 @@ body.lock{overflow:hidden}
 .ad:hover{box-shadow:inset 0 0 0 1px var(--or);transform:translateY(-3px)}
 .ad strong{display:block;font-size:.9rem}
 .ad small{color:var(--mu);font-size:.8rem}
-.ad .pr{font-family:var(--dp);font-stretch:112%;font-weight:800;color:var(--or);white-space:nowrap}
+.ad .pr{flex:none;font-family:var(--dp);font-stretch:112%;font-weight:800;color:var(--or);white-space:nowrap}
 .terms{margin-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--ln);font-size:.88rem;color:var(--mu)}
 .terms strong{color:#fff}
 .terms .btn{min-height:42px;padding:0 18px;font-size:.84rem}
@@ -376,10 +377,10 @@ body.lock{overflow:hidden}
   <div class="w about">
     <div class="about-pw rv">
       <div class="about-p"><img id="abImg" src="img/jacks.webp" onerror="nx(this)" alt="Jacks Endew" loading="lazy" width="1200" height="1607"></div>
-      <div class="chip"><div><b style="color:var(--or)">CREF</b> 007670-G/PE</div></div>
+      <div class="chip"><div class="nw"><b style="color:var(--or)">CREF</b> 007670-G/PE</div></div>
     </div>
     <div>
-      <span class="cref rv">CREF: 007670-G/PE • Reabilitação, Performance e Preparação Física</span>
+      <span class="cref rv"><span class="nw">CREF: 007670-G/PE</span> • Reabilitação, Performance e Preparação Física</span>
       <h2 class="dp h2 mk">Jacks Endew <span class="o">Personal Trainer</span></h2>
       <p class="mani" id="mani">Acredito que o treinamento físico vai muito além da estética. O movimento é uma ferramenta fundamental para desenvolver saúde, autonomia, funcionalidade e desempenho.</p>
       <p class="t rv">Minha atuação é direcionada ao treinamento físico individualizado, utilizando o treinamento funcional como principal metodologia para desenvolver capacidades físicas, melhorar a qualidade dos movimentos e potencializar o desempenho humano.</p>
@@ -503,7 +504,7 @@ body.lock{overflow:hidden}
 .sig p{color:var(--mu);font-size:.88rem;opacity:0;transition:opacity 1s .9s}
 .sig.in p{opacity:1}
 </style>
-<div class="sig" id="sig"><img src="img/wordmark.svg" alt="Jacks Endew Assinatura" width="680" height="59"><p>Movimento com propósito, treino com inteligência • CREF: 007670-G/PE</p></div>
+<div class="sig" id="sig"><img src="img/wordmark.svg" alt="Jacks Endew Assinatura" width="680" height="59"><p>Movimento com propósito, treino com inteligência • <span class="nw">CREF: 007670-G/PE</span></p></div>
 </main>
 
 <!-- ================= RODAPÉ ================= -->
@@ -533,7 +534,7 @@ body.lock{overflow:hidden}
 </style>
 <footer class="foot">
   <div class="w">
-    <span>© <span id="yr">2026</span> JACKS ENDEW • CREF: 007670-G/PE</span>
+    <span>© 2027 JACKS ENDEW • <span class="nw">CREF: 007670-G/PE</span></span>
     <nav aria-label="Contato"><a href="https://instagram.com/jacksendewtreinador" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@jacksendewtreinador</a><a href="#" data-wa="Olá Jacks! Vi seu site e quero saber mais sobre o acompanhamento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>(81) 9979-6038</a></nav>
   </div>
 </footer>
@@ -601,7 +602,7 @@ const DATA = {
     ],
     addonsTitle: 'Avaliação Física & Combos (Caruaru-PE)',
     addons: [
-      { q: 'Avaliação Física (R$ 150)', t: 'Avaliação Física Completa', d: 'Composição corporal, perimetria e metas', p: 'R$ 150,00' },
+      { q: 'Avaliação Física (R$ 150)', t: 'Avaliação Física Completa', d: 'Composição corporal, perimetria, avaliação funcional e metas', p: 'R$ 150,00' },
       { q: 'Avaliação Física + Consultoria Mensal (R$ 250)', t: 'Avaliação Física + Consultoria Mensal', d: 'Avaliação presencial + treino no app', p: 'R$ 250,00' }
     ]
   },
@@ -609,7 +610,7 @@ const DATA = {
     mod: 'Consultoria Online (App)', title: 'Consultoria Online (App Exclusivo)', desc: 'Treino personalizado com vídeos explicativos, análise por vídeo e suporte no WhatsApp.',
     plans: [
       { tag: '30 Dias', name: 'Plano Mensal', q: 'Consultoria Mensal (R$ 150)', price: '150,00', per: '/mês', note: 'Renovação mensal', items: ['Anamnese + avaliação por fotos', 'Treino no app com vídeos', 'Correção por vídeo + WhatsApp'] },
-      { tag: '90 Dias', name: 'Plano Trimestral', q: 'Consultoria Trimestral (R$ 350)', price: '350,00', per: '/trimestre', note: 'R$ 116,67/mês • Economize R$ 100', pop: true, items: ['3 meses de periodização progressiva', 'Troca estratégica a cada 4 semanas', 'Análise por vídeo + suporte VIP'] }
+      { tag: '90 Dias', name: 'Plano Trimestral', q: 'Consultoria Trimestral (R$ 350)', price: '350,00', per: '/trimestre', note: 'R$ 116,67/mês • Economize R$ 100', pop: true, items: ['3 meses de periodização progressiva', 'Troca estratégica periódica', 'Análise por vídeo + suporte VIP'] }
     ],
     addonsTitle: 'Avaliação Física & Combos com Consultoria',
     addons: [
@@ -882,7 +883,6 @@ quiz.addEventListener('submit', e => {
   ].join('\n');
   window.open(wa(t), '_blank', 'noopener');
 });
-$('#yr').textContent = new Date().getFullYear();
 }
 </script>
 </body>
